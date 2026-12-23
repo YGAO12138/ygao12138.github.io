@@ -5,177 +5,87 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Yiwei Gao | CUHK-Shenzhen</title>
   <meta name="author" content="Yiwei Gao">
-  <meta name="description" content="Yiwei Gao, MSc student at CUHK-Shenzhen. Research on how AI agents choose tools, recover from errors and act safely, and on image generation.">
+  <meta name="description" content="Yiwei Gao, M.Sc. student at CUHK-Shenzhen. Research on AI agents, tool use, agent safety and computer vision.">
   <link rel="canonical" href="https://ygao12138.github.io/">
-  <link rel="stylesheet" href="style.css?v=8484472500">
+  <link rel="stylesheet" href="/style.css?v=19974f10cf">
+  <script>
+    // Keep previously shared résumé and project links working.
+    function followOriginalLink() {
+      const id = location.hash.slice(1);
+      let page;
+      if (['papers', 'research', 'jev', 'coordae'].includes(id)) page = '/publications/';
+      if (['experience', 'awards', 'work-drawing', 'work-seismic'].includes(id)) page = '/cv/';
+      if (['projects', 'works', 'more'].includes(id) || (!page && /^work-[a-z-]+$/.test(id))) page = '/projects/';
+      if (page) location.replace(page + location.hash);
+    }
+    followOriginalLink();
+    window.addEventListener('hashchange', followOriginalLink);
+  </script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <svg aria-hidden="true" width="0" height="0" style="position:absolute">
-    <symbol id="pin" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 1a8.5 8.5 0 0 0-8.5 8.5C3.5 15 12 23 12 23s8.5-8 8.5-13.5A8.5 8.5 0 0 0 12 1Zm0 5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 1 0 0-7Z"/></symbol>
-    <symbol id="mail" viewBox="0 0 24 24"><path d="M2 4h20c.55 0 1 .45 1 1v1L12 13 1 6V5c0-.55.45-1 1-1ZM1 8l11 7 11-7v11c0 .55-.45 1-1 1H2c-.55 0-1-.45-1-1Z"/></symbol>
-    <symbol viewBox="0 0 24 24" id="github"><path fill="currentColor" stroke="none" d="M12 1.1A11.1 11.1 0 0 0 8.5 22.7c.57.1.76-.23.76-.52v-2.1c-3.1.68-3.75-1.3-3.75-1.3-.5-1.29-1.24-1.62-1.24-1.62-1.01-.69.08-.67.08-.67 1.12.08 1.7 1.14 1.7 1.14.99 1.71 2.6 1.21 3.26.92.1-.72.39-1.22.71-1.5-2.48-.28-5.08-1.24-5.08-5.51a4.3 4.3 0 0 1 1.15-3c-.12-.28-.5-1.42.1-2.96 0 0 .94-.3 3.07 1.14a10.7 10.7 0 0 1 5.56 0c2.14-1.43 3.07-1.14 3.07-1.14.61 1.54.22 2.68.11 2.96a4.3 4.3 0 0 1 1.14 3c0 4.28-2.61 5.22-5.1 5.5.4.35.76 1.04.76 2.1v3.06c0 .29.2.63.77.52A11.1 11.1 0 0 0 12 1.1Z"/></symbol>
-    <symbol id="gear" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M10 1h4l.6 2.7 2 .85L19 3.1l2.9 2.8-1.5 2.4.9 2 2.7.5v3.4l-2.7.5-.9 2 1.5 2.4-2.9 2.8-2.4-1.45-2 .85L14 24h-4l-.6-2.7-2-.85L5 21.9l-2.9-2.8 1.5-2.4-.9-2-2.7-.5v-3.4l2.7-.5.9-2-1.5-2.4L5 3.1l2.4 1.45 2-.85Zm2 7.3a4.2 4.2 0 1 0 0 8.4 4.2 4.2 0 1 0 0-8.4Z"/></symbol>
-    <symbol id="cap" viewBox="0 0 24 24"><path d="M0 8.5 12 3l12 5.5-12 5.4ZM5 12.7l7 3.1 7-3.1V18c-3.4 3.2-10.6 3.2-14 0Zm17-2.1v6.1l1 3.3h-3l1-3.3V11Z"/></symbol>
-    <symbol id="documents" viewBox="0 0 24 24"><path d="M8 1h9l5 5v12a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1Zm8 1v5h5ZM5 5H3a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-1H6a1 1 0 0 1-1-1Z" fill-rule="evenodd"/></symbol>
-    <symbol id="folder" viewBox="0 0 24 24"><path d="M1 5a2 2 0 0 1 2-2h6l2.5 3H21a2 2 0 0 1 2 2H1Zm0 5h22v9a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2Z"/></symbol>
-    <symbol id="case" viewBox="0 0 24 24"><path d="M7 6V4a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v2h4a2 2 0 0 1 2 2v4H1V8a2 2 0 0 1 2-2Zm2 0h6V4H9ZM1 14h9v2h4v-2h9v5a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2Z" fill-rule="evenodd"/></symbol>
-    <symbol id="medal" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M2 1h6l4 6-5 2Zm20 0h-6l-3 4.5 2 2L17 9Zm-10 7a7.5 7.5 0 1 0 0 15 7.5 7.5 0 1 0 0-15Zm0 3 1.35 2.8 3.15.45-2.25 2.2.53 3.05L12 18l-2.78 1.5.53-3.05-2.25-2.2 3.15-.45Z"/></symbol>
-  </svg>
   <header>
     <nav class="wrap" aria-label="Main">
-      <a href="#top">Home</a>
-      <a href="#papers">Publications</a>
-      <a href="#projects">Projects</a>
-      <a href="#experience">Experience</a>
-      <a href="assets/Yiwei-Gao-CV.pdf" aria-label="CV (PDF)">CV</a>
+      <a href="/" aria-current="page">Yiwei Gao</a>
+      <a href="/publications/">Publications</a>
+      <a href="/projects/">Projects</a>
+      <a href="/cv/">CV</a>
     </nav>
   </header>
-
   <div class="wrap layout">
-    <aside id="contact" aria-label="Contact">
-      <img class="portrait" src="assets/yiwei-gao.jpg" alt="Portrait of Yiwei Gao" width="168" height="168">
-      <h1>Yiwei Gao</h1>
+    <aside id="contact" aria-label="Profile and contact">
+      <img class="portrait" src="/assets/yiwei-gao.jpg" width="168" height="168" alt="Portrait of Yiwei Gao">
+      <div class="identity">
+        <h1>Yiwei</h1>
+        <p>M.Sc. student at <span>CUHK-Shenzhen</span>. I study AI agents and computer vision.</p>
+      </div>
       <address>
-        <span><svg aria-hidden="true"><use href="#pin"/></svg>Shenzhen, China</span>
-        <a href="mailto:yiwei2370@gmail.com"><svg aria-hidden="true"><use href="#mail"/></svg>yiwei2370@gmail.com</a>
-        <a href="https://github.com/YGAO12138"><svg aria-hidden="true"><use href="#github"/></svg>GitHub</a>
+        <span><svg aria-hidden="true"><use href="/assets/icons.svg#pin"/></svg>Shenzhen, China</span>
+        <a href="mailto:yiwei2370@gmail.com" title="yiwei2370@gmail.com"><svg aria-hidden="true"><use href="/assets/icons.svg#mail"/></svg>Email</a>
+        <a href="https://github.com/YGAO12138"><svg aria-hidden="true"><use href="/assets/icons.svg#github"/></svg>GitHub</a>
+        <a href="/assets/Yiwei-Gao-CV.pdf"><svg aria-hidden="true"><use href="/assets/icons.svg#pdf"/></svg>CV (PDF)</a>
       </address>
     </aside>
-
     <main id="main">
       <section id="about">
-        <h2><svg aria-hidden="true"><use href="#gear"/></svg>About me</h2>
-        <p>I’m a master’s student at
-          <a href="https://www.cuhk.edu.cn/en">The Chinese University of Hong Kong, Shenzhen</a>.
-          I work with <a href="https://ming1993li.github.io/">Prof. Ming Li</a> in the
-          <a href="https://ming1993li.github.io/group/">OmniAI Lab</a>.</p>
-        <p>I study how <strong>AI agents</strong> choose tools, recover from errors and respond to unsafe requests.
-          I also work on <strong>image generation</strong> and efficient vision models.</p>
+        <h2><svg class="gear" aria-hidden="true"><use href="/assets/icons.svg#gear"/></svg>About me</h2>
+        <ul>
+          <li>I’m a master’s student at <a href="https://www.cuhk.edu.cn/en">The Chinese University of Hong Kong, Shenzhen</a>.
+            I work with <a href="https://ming1993li.github.io/">Prof.&nbsp;Ming&nbsp;Li</a> in the <a href="https://ming1993li.github.io/group/">OmniAI Lab</a>.</li>
+          <li>I study how <strong>AI agents</strong> decide when to act. I co-developed <a href="/publications/#jev">JevLimit</a> to test whether models can recognize when none of the available actions is valid.
+            I now work on <a href="/projects/#work-harness">tool use and recovery</a> and <a href="/projects/#work-guard">agent safety</a>.</li>
+          <li>In <strong>computer vision</strong>, I’ve worked on image generation with <a href="/publications/#coordae">CoordAE</a> and on efficient face anti-spoofing with <a href="/projects/#work-riskexit">RiskExit</a>.</li>
+        </ul>
       </section>
 
       <section id="education">
-        <h2><svg aria-hidden="true"><use href="#cap"/></svg>Education</h2>
-        <ul>
-          <li><strong>M.Sc. in Artificial Intelligence for Science</strong>, CUHK-Shenzhen, <span>2028 (expected)</span></li>
-          <li><strong>B.Eng. in Software Engineering</strong>, Dalian University of Technology, 2026</li>
-        </ul>
-      </section>
-
-      <section id="research">
-        <h2 id="papers"><svg aria-hidden="true"><use href="#documents"/></svg>Selected Publications</h2>
-        <article class="paper" id="jev">
-          <a class="figure" href="https://github.com/OmniAI-Lab-CUHKSZ/REAL_JEV/blob/main/Jev-Like_Models_and_Decision_Systems_A_Survey.pdf" aria-label="Read the Jev survey">
-            <img src="assets/jev-architectures.png" width="840" height="362" alt="Decision model architectures using label tokens, classification heads or similarity scores">
-          </a>
-          <div>
-            <h3>Jev-Like Models in Decision Systems: A Survey and Benchmark</h3>
-            <p class="authors"><strong>Yiwei Gao</strong><sup>*</sup>, Chenhao Zhang<sup>*</sup>, Mingcheng Ye<sup>*</sup>, Jiale Chen<sup>*</sup>, Junbo Zhang, Mingxuan Li, Hongbin Xu, Hehe Fan, Baoyuan Wu, Ming Li, Zheng Zhu, Boxin Shi, Ehsan Adeli</p>
-            <p class="citation"><em>Preprint, 2026</em>
-              <a href="https://github.com/OmniAI-Lab-CUHKSZ/REAL_JEV/blob/main/Jev-Like_Models_and_Decision_Systems_A_Survey.pdf">[Paper]</a>
-              <a href="https://omniai-lab-cuhksz.github.io/REAL_JEV/">[Project]</a>
-              <a href="https://github.com/OmniAI-Lab-CUHKSZ/REAL_JEV">[GitHub]</a>
-            </p>
-            <div class="remarks">
-              <details>
-                <summary>Research notes</summary>
-                <p>I led the writing of the survey and co-developed JevLimit. We tested whether models could decline to act when every option was invalid. Across nine model configurations, the median rate of choosing an invalid option was 37.7%.</p>
-              </details>
-              <span class="note">* Equal contribution</span>
+        <h2><svg aria-hidden="true"><use href="/assets/icons.svg#cap"/></svg>Education</h2>
+        <ul class="schools">
+          <li>
+            <a class="emblem" href="https://www.cuhk.edu.cn/en" aria-label="CUHK-Shenzhen website">
+              <img src="/assets/cuhk-shenzhen.png" width="56" height="56" alt="CUHK-Shenzhen emblem">
+            </a>
+            <div><strong>The Chinese University of Hong Kong, Shenzhen</strong>
+              <p>M.Sc. in Artificial Intelligence for Science <span class="years">2026 – 2028 (expected)</span></p>
             </div>
-          </div>
-        </article>
-        <article class="paper" id="coordae">
-          <a class="figure" href="https://arxiv.org/pdf/2612.10521" aria-label="Read the CoordAE paper">
-            <img src="assets/coordae.jpg" width="860" height="423" alt="CoordAE training efficiency and generated images at successive training epochs">
-          </a>
-          <div>
-            <h3>CoordAE: Representing Images as Coordinates for E<sup>4</sup>fficient Reconstruction and Generation</h3>
-            <p class="authors">Weichen Yang, Sifan Zhou, <strong>Yiwei Gao</strong>, Linrui Xu, Ping Nie, Xin Meng, Ming Li, Richard Yu</p>
-            <p class="citation"><em>arXiv preprint, 2026</em>
-              <a href="https://arxiv.org/pdf/2612.10521">[Paper]</a>
-              <a href="https://arxiv.org/abs/2612.10521">[arXiv]</a>
-            </p>
-            <div class="remarks">
-              <details>
-                <summary>Research notes</summary>
-                <p>CoordAE represents an image as coordinates in a shared grid of visual features. I tested how many coordinates to use per location. Increasing the number of pairs from four to sixteen improved reconstruction PSNR by 6.15 dB, but generation quality fell. With the same 130M-parameter generator, FID rose from 1.67 to 2.55.</p>
-              </details>
-            </div>
-          </div>
-        </article>
-      </section>
-
-      <section id="projects">
-        <h2 id="works"><svg aria-hidden="true"><use href="#folder"/></svg>Selected Projects</h2>
-        <article class="project" id="work-harness">
-          <h3>JEV-Harness RSI: Recovering incomplete tool calls</h3>
-          <p>In our <a href="#jev">JevLimit</a> experiments, we found that models often picked an action even when none was valid.
-            I built a replay tool to trace these failures in AppWorld. In one case, 22 of 26 options already contained invalid dates before the model saw them.</p>
-          <p>We redesigned the system to let the agent choose a tool before it knows every argument.
-            If a value is missing, the system pauses the call, follows a dependency graph to retrieve the value, then resumes.
-            We held Mini-9B’s weights fixed and tested the changes across eight batches. The agent solved <strong>59 of 240 training tasks</strong>, up from 28.</p>
-          <details>
-            <summary>A trace from AppWorld</summary>
-            <p>Asked to total payment requests from the past five days, the agent added up all 77 requests.
-              The replay showed that the calculation ignored the date range.
-              Applying the filter first changed the total from $3,264 to the correct $467.
-              I replayed previously solved tasks after each change to catch regressions.</p>
-          </details>
-        </article>
-        <article class="project" id="work-guard">
-          <h3>Auditing AI agents as they act</h3>
-          <p>An agent can attempt an unauthorized action, fail, then refuse the request.
-            A reviewer who reads only the refusal will miss the attempt.
-            We’re developing an auditor that checks tool calls as they happen and combines those checks with an assessment of the final response.</p>
-        </article>
-        <article class="project" id="work-riskexit">
-          <h3>RiskExit: Early exits for face anti-spoofing</h3>
-          <p>In collaboration with <strong>HONOR</strong>, I built a 3.5M-parameter vision model that checks whether a face is live and predicts 40 facial attributes.
-            For a likely live face, it stops early only when both predictions are reliable.</p>
-          <p>On CelebA-Spoof, the share of attacks accepted as genuine fell from 15.65% to <strong>12.84%</strong> while the false rejection rate held at 0.10%.
-            In a separate CPU replay, mean latency fell from 22.23 to 13.64 ms per image, though the 95th percentile rose from 23.41 to 24.87 ms.</p>
-        </article>
-        <details class="archive" id="more">
-          <summary>Other projects and coursework</summary>
-          <ul>
-            <li id="work-thesis"><strong>Local-first question answering.</strong> For my undergraduate thesis, I fine-tuned Qwen1.5-1.8B-Chat with LoRA on CMRC2018 and WebQA. The system retrieves evidence from ChromaDB and falls back to web search when local evidence is weak.</li>
-            <li id="work-duplex"><strong>Full-duplex agents.</strong> I built a simulated booking service to test whether an agent can cancel a pending reservation in time when a user changes their mind.</li>
-            <li id="work-adaptive"><strong>Adaptive reasoning data.</strong> In a pilot study, I checked whether labels in PRM800K and RAGBench matched the reasoning steps and passages they were meant to evaluate.</li>
-            <li id="work-texels"><strong>Six noisy texels.</strong> We reconstructed garment textures from six observations. Modeling both the motif and the location of an unreliable marker reduced total variation distance from 0.3541 to 0.0419.</li>
-            <li id="work-transit"><strong>Hong Kong after dark.</strong> Huibo Shao and I compared census data with bus schedules for 211 areas. Scheduled stop calls per hour fell by 91.8% overnight.</li>
-            <li id="work-quantum"><strong>QAS-Bench.</strong> I presented <a href="https://proceedings.mlr.press/v202/lu23f.html">Lu et al.’s ICML 2023 paper</a> on how different search algorithms design and evaluate quantum circuits.</li>
-            <li id="work-ocean"><strong>Underwater image enhancement.</strong> Our team combined wavelet and Fourier features with a spatial model to recover texture and contrast.</li>
-            <li id="work-management"><strong>Department management system.</strong> I built an administrative application with Spring Boot, MySQL and Vue.</li>
-            <li id="work-tcp"><strong>Concurrent TCP service.</strong> I implemented a multithreaded TCP server and client in C with POSIX sockets on Linux.</li>
-          </ul>
-        </details>
-      </section>
-
-      <section id="experience">
-        <h2><svg aria-hidden="true"><use href="#case"/></svg>Experience</h2>
-        <ul class="entries">
-          <li><strong>OmniAI Lab, CUHK-Shenzhen</strong> · 2026–present<br>
-            My research focuses on agent decision-making, safety evaluation and generative vision models.</li>
-          <li><strong>Shandong Lingtuo</strong> · January–February 2026<br>
-            As a financial risk modeling intern, I built a credit scorecard and a dashboard to help reviewers assess bridge loans.</li>
-          <li><strong>Beijing Fanxiu Technology</strong> · Summers of 2023 and 2024<br>
-            As a technical intern, I helped deploy multimedia systems and tested the stability of embedded hardware.</li>
-        </ul>
-      </section>
-
-      <section id="awards">
-        <h2><svg aria-hidden="true"><use href="#medal"/></svg>Honors &amp; Competitions</h2>
-        <ul class="entries">
-          <li><strong>Entrance Scholarship</strong>, CUHK-Shenzhen, 2026</li>
-          <li><strong>Kaggle Bronze Medal</strong>, 2025</li>
-          <li><strong>Kaggle competitions</strong>
-            <ul>
-              <li id="work-drawing"><a href="https://www.kaggle.com/competitions/drawing-with-llms">Drawing with LLMs</a>. I tuned prompts, color quantization and path simplification to keep generated SVGs within a strict file size limit.</li>
-              <li id="work-seismic"><a href="https://www.kaggle.com/competitions/waveform-inversion">Geophysical Waveform Inversion</a>. We trained U-Net models to predict subsurface velocity maps from seismic signals.</li>
-            </ul>
           </li>
-          <li><strong>Third Prize, Social Practice Research Report</strong>, Dalian University of Technology, 2024. Our team worked with residents of Mulan County on mobile utility payments and solar power.</li>
+          <li>
+            <a class="emblem" href="https://en.dlut.edu.cn/" aria-label="Dalian University of Technology website">
+              <img src="/assets/dut.png" width="46" height="46" alt="Dalian University of Technology emblem">
+            </a>
+            <div><strong>Dalian University of Technology</strong>
+              <p>B.Eng. in Software Engineering <span class="years">2022 – 2026</span></p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section id="news">
+        <h2><svg aria-hidden="true"><use href="/assets/icons.svg#rss"/></svg>Recent news</h2>
+        <ul>
+          <li><time datetime="2026-12">[Dec. 2026]</time> Our paper <a href="/publications/#coordae">CoordAE</a> is now available on <a href="https://arxiv.org/abs/2612.10521">arXiv</a>.</li>
+          <li><time datetime="2026-11">[Nov. 2026]</time> We released a <a href="/publications/#jev">preprint of our survey</a> on decision models.</li>
+          <li><time datetime="2026-09">[Sept. 2026]</time> I started my master’s at CUHK-Shenzhen with an entrance scholarship.</li>
         </ul>
       </section>
     </main>
@@ -183,18 +93,5 @@
   <footer>
     <div class="wrap"><span>© 2026 Yiwei Gao</span><a href="#top">Back to top</a></div>
   </footer>
-  <script>
-    // Keep links to archived projects from earlier versions of the site working.
-    function revealProject() {
-      const target = document.getElementById(location.hash.slice(1));
-      const archive = target?.closest('details.archive');
-      if (archive && target !== archive && !archive.open) {
-        archive.open = true;
-        target.scrollIntoView();
-      }
-    }
-    window.addEventListener('hashchange', revealProject);
-    revealProject();
-  </script>
 </body>
 </html>

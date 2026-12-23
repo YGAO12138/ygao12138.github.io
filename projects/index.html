@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en" id="top">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects | Yiwei Gao</title>
+  <meta name="author" content="Yiwei Gao">
+  <meta name="description" content="Yiwei Gao’s work on recovering failed tool calls, safety auditing and efficient face anti-spoofing.">
+  <link rel="canonical" href="https://ygao12138.github.io/projects/">
+  <link rel="stylesheet" href="/style.css?v=19974f10cf">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <nav class="wrap" aria-label="Main">
+      <a href="/">Yiwei Gao</a>
+      <a href="/publications/">Publications</a>
+      <a href="/projects/" aria-current="page">Projects</a>
+      <a href="/cv/">CV</a>
+    </nav>
+  </header>
+  <div class="wrap layout">
+    <aside id="contact" aria-label="Profile and contact">
+      <img class="portrait" src="/assets/yiwei-gao.jpg" width="168" height="168" alt="Portrait of Yiwei Gao">
+      <div class="identity">
+        <h1>Yiwei</h1>
+        <p>M.Sc. student at <span>CUHK-Shenzhen</span>. I study AI agents and computer vision.</p>
+      </div>
+      <address>
+        <span><svg aria-hidden="true"><use href="/assets/icons.svg#pin"/></svg>Shenzhen, China</span>
+        <a href="mailto:yiwei2370@gmail.com" title="yiwei2370@gmail.com"><svg aria-hidden="true"><use href="/assets/icons.svg#mail"/></svg>Email</a>
+        <a href="https://github.com/YGAO12138"><svg aria-hidden="true"><use href="/assets/icons.svg#github"/></svg>GitHub</a>
+        <a href="/assets/Yiwei-Gao-CV.pdf"><svg aria-hidden="true"><use href="/assets/icons.svg#pdf"/></svg>CV (PDF)</a>
+      </address>
+    </aside>
+    <main id="main">
+      <section id="projects">
+        <h2 id="works"><svg aria-hidden="true"><use href="/assets/icons.svg#folder"/></svg>Selected Projects</h2>
+        <article class="project" id="work-harness">
+          <h3>JEV-Harness RSI: Recovering incomplete tool calls</h3>
+          <p>In our <a href="/publications/#jev">JevLimit</a> experiments, we found that models often picked an action even when none was valid.
+            I built a replay tool to trace these failures in AppWorld. In one case, 22 of 26 options already contained invalid dates before the model saw them.</p>
+          <p>We redesigned the system to let the agent choose a tool before it knows every argument.
+            If a value is missing, the system pauses the call, follows a dependency graph to retrieve the value, then resumes.
+            We held Mini-9B’s weights fixed and tested the changes across eight batches. The agent solved <strong>59 of 240 training tasks</strong>, up from 28.</p>
+          <details>
+            <summary>A trace from AppWorld</summary>
+            <p>Asked to total payment requests from the past five days, the agent added up all 77 requests.
+              The replay showed that the calculation ignored the date range.
+              Applying the filter first changed the total from $3,264 to the correct $467.
+              I replayed previously solved tasks after each change to catch regressions.</p>
+          </details>
+        </article>
+        <article class="project" id="work-guard">
+          <h3>Auditing AI agents as they act</h3>
+          <p>An agent can attempt an unauthorized action, fail, then refuse the request.
+            A reviewer who reads only the refusal will miss the attempt.
+            We’re developing an auditor that checks tool calls as they happen and combines those checks with an assessment of the final response.</p>
+        </article>
+        <article class="project" id="work-riskexit">
+          <h3>RiskExit: Early exits for face anti-spoofing</h3>
+          <p>In collaboration with <strong>HONOR</strong>, I built a 3.5M-parameter vision model that checks whether a face is live and predicts 40 facial attributes.
+            For a likely live face, it stops early only when both predictions are reliable.</p>
+          <p>On CelebA-Spoof, the share of attacks accepted as genuine fell from 15.65% to <strong>12.84%</strong> while the false rejection rate held at 0.10%.
+            In a separate CPU replay, mean latency fell from 22.23 to 13.64 ms per image, though the 95th percentile rose from 23.41 to 24.87 ms.</p>
+        </article>
+        <details class="archive" id="more">
+          <summary>Other projects and coursework</summary>
+          <ul>
+            <li id="work-thesis"><strong>Local-first question answering.</strong> For my undergraduate thesis, I fine-tuned Qwen1.5-1.8B-Chat with LoRA on CMRC2018 and WebQA. The system retrieves evidence from ChromaDB and falls back to web search when local evidence is weak.</li>
+            <li id="work-duplex"><strong>Full-duplex agents.</strong> I built a simulated booking service to test whether an agent can cancel a pending reservation in time when a user changes their mind.</li>
+            <li id="work-adaptive"><strong>Adaptive reasoning data.</strong> In a pilot study, I checked whether labels in PRM800K and RAGBench matched the reasoning steps and passages they were meant to evaluate.</li>
+            <li id="work-texels"><strong>Six noisy texels.</strong> We reconstructed garment textures from six observations. Modeling both the motif and the location of an unreliable marker reduced total variation distance from 0.3541 to 0.0419.</li>
+            <li id="work-transit"><strong>Hong Kong after dark.</strong> Huibo Shao and I compared census data with bus schedules for 211 areas. Scheduled stop calls per hour fell by 91.8% overnight.</li>
+            <li id="work-quantum"><strong>QAS-Bench.</strong> I presented <a href="https://proceedings.mlr.press/v202/lu23f.html">Lu et al.’s ICML 2023 paper</a> on how different search algorithms design and evaluate quantum circuits.</li>
+            <li id="work-ocean"><strong>Underwater image enhancement.</strong> Our team combined wavelet and Fourier features with a spatial model to recover texture and contrast.</li>
+            <li id="work-management"><strong>Department management system.</strong> I built an administrative application with Spring Boot, MySQL and Vue.</li>
+            <li id="work-tcp"><strong>Concurrent TCP service.</strong> I implemented a multithreaded TCP server and client in C with POSIX sockets on Linux.</li>
+          </ul>
+        </details>
+      </section>
+    </main>
+  </div>
+  <footer>
+    <div class="wrap"><span>© 2026 Yiwei Gao</span><a href="#top">Back to top</a></div>
+  </footer>
+  <script>
+    // Keep links to archived projects from earlier versions of the site working.
+    function revealProject() {
+      const target = document.getElementById(location.hash.slice(1));
+      const archive = target?.closest('details.archive');
+      if (archive && !archive.open) {
+        archive.open = true;
+        target.scrollIntoView();
+      }
+    }
+    window.addEventListener('hashchange', revealProject);
+    revealProject();
+  </script>
+</body>
+</html>

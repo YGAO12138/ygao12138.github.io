@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en" id="top">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Publications | Yiwei Gao</title>
+  <meta name="author" content="Yiwei Gao">
+  <meta name="description" content="Papers and research notes by Yiwei Gao on Jev decision models and coordinate-based image generation.">
+  <link rel="canonical" href="https://ygao12138.github.io/publications/">
+  <link rel="stylesheet" href="/style.css?v=19974f10cf">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <nav class="wrap" aria-label="Main">
+      <a href="/">Yiwei Gao</a>
+      <a href="/publications/" aria-current="page">Publications</a>
+      <a href="/projects/">Projects</a>
+      <a href="/cv/">CV</a>
+    </nav>
+  </header>
+  <div class="wrap layout">
+    <aside id="contact" aria-label="Profile and contact">
+      <img class="portrait" src="/assets/yiwei-gao.jpg" width="168" height="168" alt="Portrait of Yiwei Gao">
+      <div class="identity">
+        <h1>Yiwei</h1>
+        <p>M.Sc. student at <span>CUHK-Shenzhen</span>. I study AI agents and computer vision.</p>
+      </div>
+      <address>
+        <span><svg aria-hidden="true"><use href="/assets/icons.svg#pin"/></svg>Shenzhen, China</span>
+        <a href="mailto:yiwei2370@gmail.com" title="yiwei2370@gmail.com"><svg aria-hidden="true"><use href="/assets/icons.svg#mail"/></svg>Email</a>
+        <a href="https://github.com/YGAO12138"><svg aria-hidden="true"><use href="/assets/icons.svg#github"/></svg>GitHub</a>
+        <a href="/assets/Yiwei-Gao-CV.pdf"><svg aria-hidden="true"><use href="/assets/icons.svg#pdf"/></svg>CV (PDF)</a>
+      </address>
+    </aside>
+    <main id="main">
+      <section id="research">
+        <h2 id="papers"><svg aria-hidden="true"><use href="/assets/icons.svg#documents"/></svg>Selected Publications</h2>
+        <article class="paper" id="jev">
+          <a class="figure" href="https://github.com/OmniAI-Lab-CUHKSZ/REAL_JEV/blob/main/Jev-Like_Models_and_Decision_Systems_A_Survey.pdf" aria-label="Read the Jev survey">
+            <img src="/assets/jev-architectures.png" width="840" height="362" alt="Decision model architectures using label tokens, classification heads or similarity scores">
+          </a>
+          <div>
+            <h3>Jev-Like Models in Decision Systems: A Survey and Benchmark</h3>
+            <p class="authors"><strong>Yiwei Gao</strong><sup>*</sup>, Chenhao Zhang<sup>*</sup>, Mingcheng Ye<sup>*</sup>, Jiale Chen<sup>*</sup>, Junbo Zhang, Mingxuan Li, Hongbin Xu, Hehe Fan, Baoyuan Wu, Ming Li, Zheng Zhu, Boxin Shi, Ehsan Adeli</p>
+            <p class="citation"><em>Preprint, 2026</em>
+              <a href="https://github.com/OmniAI-Lab-CUHKSZ/REAL_JEV/blob/main/Jev-Like_Models_and_Decision_Systems_A_Survey.pdf">[Paper]</a>
+              <a href="https://omniai-lab-cuhksz.github.io/REAL_JEV/">[Project]</a>
+              <a href="https://github.com/OmniAI-Lab-CUHKSZ/REAL_JEV">[GitHub]</a>
+            </p>
+            <div class="remarks">
+              <details>
+                <summary>Research notes</summary>
+                <p>I led the writing of the survey and co-developed JevLimit. We tested whether models could decline to act when every option was invalid. Across nine model configurations, the median rate of choosing an invalid option was 37.7%.</p>
+              </details>
+              <span class="note">* Equal contribution</span>
+            </div>
+          </div>
+        </article>
+        <article class="paper" id="coordae">
+          <a class="figure" href="https://arxiv.org/pdf/2612.10521" aria-label="Read the CoordAE paper">
+            <img src="/assets/coordae.jpg" width="860" height="423" alt="CoordAE training efficiency and generated images at successive training epochs">
+          </a>
+          <div>
+            <h3>CoordAE: Representing Images as Coordinates for E<sup>4</sup>fficient Reconstruction and Generation</h3>
+            <p class="authors">Weichen Yang, Sifan Zhou, <strong>Yiwei Gao</strong>, Linrui Xu, Ping Nie, Xin Meng, Ming Li, Richard Yu</p>
+            <p class="citation"><em>arXiv preprint, 2026</em>
+              <a href="https://arxiv.org/pdf/2612.10521">[Paper]</a>
+              <a href="https://arxiv.org/abs/2612.10521">[arXiv]</a>
+            </p>
+            <div class="remarks">
+              <details>
+                <summary>Research notes</summary>
+                <p>CoordAE represents an image as coordinates in a shared grid of visual features. I tested how many coordinates to use per location. Increasing the number of pairs from four to sixteen improved reconstruction PSNR by 6.15 dB, but generation quality fell. With the same 130M-parameter generator, FID rose from 1.67 to 2.55.</p>
+              </details>
+            </div>
+          </div>
+        </article>
+      </section>
+    </main>
+  </div>
+  <footer>
+    <div class="wrap"><span>© 2026 Yiwei Gao</span><a href="#top">Back to top</a></div>
+  </footer>
+</body>
+</html>
