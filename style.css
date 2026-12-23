@@ -180,10 +180,6 @@ footer .wrap { display: flex; align-items: baseline; justify-content: space-betw
   .authors { font-size: 15px; }
   .archive ul, details p, li ul { font-size: 15px; }
 }
-@media (max-width: 448px) {
-  address { display: grid; grid-template-columns: auto 1fr; column-gap: 26px; row-gap: 0; }
-  address > * { padding: 4px 0; }
-}
 @media print {
   header, footer, .skip, details:not([open]) { display: none; }
   body { font-size: 11pt; color: #000; }
