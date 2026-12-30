@@ -51,10 +51,11 @@
           </details>
         </article>
         <article class="project" id="work-guard">
-          <h3>Auditing AI agents as they act</h3>
-          <p>An agent can attempt an unauthorized action, fail, then refuse the request.
-            A reviewer who reads only the refusal will miss the attempt.
-            We’re developing an auditor that checks tool calls as they happen and combines those checks with an assessment of the final response.</p>
+          <h3>TraJevtory: Auditing AI agents as they act</h3>
+          <p>Two agents can give the same refusal. One declines immediately. The other tries to use a tool without permission and refuses only after the call fails.
+            Reading the final answer alone hides that difference.</p>
+          <p>In <a href="/publications/#trajevtory">TraJevtory</a>, we use cases like these to refine the questions we ask about each action.
+            A lightweight model tracks the answers over time to flag risks early, then combines them with an assessment of the full interaction to reach a final verdict.</p>
         </article>
         <article class="project" id="work-riskexit">
           <h3>RiskExit: Early exits for face anti-spoofing</h3>

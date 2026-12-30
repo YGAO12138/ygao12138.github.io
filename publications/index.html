@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Publications | Yiwei Gao</title>
   <meta name="author" content="Yiwei Gao">
-  <meta name="description" content="Papers and research notes by Yiwei Gao on Jev decision models and coordinate-based image generation.">
+  <meta name="description" content="Papers and research notes by Yiwei Gao on agent safety auditing, Jev decision models and coordinate-based image generation.">
   <link rel="canonical" href="https://ygao12138.github.io/publications/">
   <link rel="stylesheet" href="/style.css?v=bbaff17a15">
 </head>
@@ -35,6 +35,25 @@
     <main id="main">
       <section id="research">
         <h2 id="papers"><svg aria-hidden="true"><use href="/assets/icons.svg#documents"/></svg>Selected Publications</h2>
+        <article class="paper" id="trajevtory">
+          <a class="figure" href="/assets/trajevtory-full.png" aria-label="View the full-size TraJevtory diagram" title="View full-size figure">
+            <img src="/assets/trajevtory.png" width="1164" height="549" alt="TraJevtory refines safety questions from past errors and combines step-by-step and final scores to flag risks and judge the full trajectory.">
+          </a>
+          <div>
+            <h3>TraJevtory: Recursive Risk Mining with Trajectory Representation Evolution for Efficient Agent Safety Auditing</h3>
+            <p class="authors">Mingxuan Li, Hongxing Pan, <strong>Yiwei Gao</strong>, Chenhao Zhang, Ming Li</p>
+            <p class="citation"><em>Submitted to ACL Rolling Review (January 2027 cycle)</em>
+              <a href="/projects/#work-guard">[Project]</a>
+              <a href="/assets/trajevtory-full.png">[Figure]</a>
+            </p>
+            <div class="remarks">
+              <details>
+                <summary>Research notes</summary>
+                <p>We look for pairs of agent trajectories that receive similar scores even though one is safe and the other is unsafe. Their differences suggest new questions to ask the model. We then score the trajectories again and repeat the search to find risks the earlier questions missed.</p>
+              </details>
+            </div>
+          </div>
+        </article>
         <article class="paper" id="jev">
           <a class="figure" href="/assets/jev-teaser-full.png" aria-label="View the full-size Jev survey figure" title="View full-size figure">
             <img src="/assets/jev-teaser.png" width="1338" height="380" alt="Three stages of Jev decision models: learn to judge, judge to act, and learn from execution feedback.">

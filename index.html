@@ -13,7 +13,7 @@
     function followOriginalLink() {
       const id = location.hash.slice(1);
       let page;
-      if (['papers', 'research', 'jev', 'coordae'].includes(id)) page = '/publications/';
+      if (['papers', 'research', 'trajevtory', 'jev', 'coordae'].includes(id)) page = '/publications/';
       if (['experience', 'awards', 'work-drawing', 'work-seismic'].includes(id)) page = '/cv/';
       if (['projects', 'works', 'more'].includes(id) || (!page && /^work-[a-z-]+$/.test(id))) page = '/projects/';
       if (page) location.replace(page + location.hash);
@@ -52,7 +52,7 @@
           <li>I’m a master’s student at <a href="https://www.cuhk.edu.cn/en">The Chinese University of Hong Kong, Shenzhen</a>.
             I work with <a href="https://ming1993li.github.io/">Prof.&nbsp;Ming&nbsp;Li</a> in the <a href="https://ming1993li.github.io/group/">OmniAI Lab</a>.</li>
           <li>I study how <strong>AI agents</strong> decide when to act. I co-developed <a href="/publications/#jev">JevLimit</a> to test whether models can recognize when none of the available actions is valid.
-            I now work on <a href="/projects/#work-harness">tool use and recovery</a> and <a href="/projects/#work-guard">agent safety</a>.</li>
+            I also study how agents <a href="/projects/#work-harness">recover from failed tool calls</a> and how to detect unsafe actions as they happen with <a href="/publications/#trajevtory">TraJevtory</a>.</li>
           <li>In <strong>computer vision</strong>, I’ve worked on image generation with <a href="/publications/#coordae">CoordAE</a> and on efficient face anti-spoofing with <a href="/projects/#work-riskexit">RiskExit</a>.</li>
         </ul>
       </section>
@@ -82,6 +82,7 @@
       <section id="news">
         <h2><svg aria-hidden="true"><use href="/assets/icons.svg#rss"/></svg>Recent news</h2>
         <ul>
+          <li><time datetime="2026-12">[Dec. 2026]</time> We submitted <a href="/publications/#trajevtory">TraJevtory</a> to the January 2027 cycle of ACL Rolling Review.</li>
           <li><time datetime="2026-12">[Dec. 2026]</time> Our paper <a href="/publications/#coordae">CoordAE</a> is now available on <a href="https://arxiv.org/abs/2612.10521">arXiv</a>.</li>
           <li><time datetime="2026-11">[Nov. 2026]</time> We released a <a href="/publications/#jev">preprint of our survey</a> on decision models.</li>
           <li><time datetime="2026-09">[Sept. 2026]</time> I started my master’s at CUHK-Shenzhen with an entrance scholarship.</li>
